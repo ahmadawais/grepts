@@ -1,0 +1,22 @@
+# Node.js / TypeScript
+node_modules
+dist
+*.tsbuildinfo
+.turbo
+.bench-fixtures
+.test-fixtures
+.test-walker-fixtures
+pnpm-lock.yaml
+
+# Editor
+.*.swp
+tags
+/.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# opensrc - source code for packages
+opensrc
+opensrc/
