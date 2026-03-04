@@ -14,4 +14,3 @@
 
 # Workflow
 - Communicate progress during long-running operations (benchmarks, builds) — don't go silent. Confidence: 0.65
-

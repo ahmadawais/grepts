@@ -281,4 +281,4 @@ pnpm lint
 
 ## License
 
-Apache-2.0
+Apache-2.0 by [Ahmad Awais](https://x.com/MrAhmadAwais) built with [Command Code](https://commandcode.ai/).
